@@ -1,0 +1,17 @@
+# Learning goals
+
+The goal is not only to learn how backend systems are written, but to understand how applications operate behind the scenes — how servers handle requests, how data is structured and stored, how performance is optimized, and how applications are deployed to real-world environments.
+
+The Top Ten goals to achieve
+## **Top 10 Learning Goals**
+
+1. Master core programming fundamentals
+2. Build proficiency at modern JavaScript (ES6+)
+3. Understand Linux and development environment basics
+4. Apply version control using Git
+5. Develop backend applications with Node.js
+6. Build RESTful APIs with Express.js
+7. Learn TypeScript scalable codebases
+8. Design and manage databases with MongoDB
+9. Optimize application performance with Redis
+10. Deploy and maintain a production-ready application
